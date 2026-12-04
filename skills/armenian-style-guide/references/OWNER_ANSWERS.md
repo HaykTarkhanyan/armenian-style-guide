@@ -106,4 +106,10 @@ These close every question in `QUESTIONS_FOR_NATIVE_SPEAKER.md` that the sources
 |----|----------|---------------------------|
 | A84 | the quantifiers: ∀ = «ցանկացած», ∃ = «գոյություն ունի» | Read a definition as «Ցանկացած դրական էպսիլոնի համար գոյություն ունի դրական դելտա, այնպիսին, որ ...», not «Ամեն դրական էպսիլոնի համար կա դրական դելտա». The same in prose that states the quantifier («եթե ցանկացած էպսիլոնի համար այդպիսի դելտա միշտ գոյություն ունի», «զրոյին ձգտող ցանկացած այդպիսի հաջորդականության համար»), and in the labels under a formula. Not a quantifier, so unchanged: «ամեն անգամ» (every time), «Կա նաև երկրորդ սահմանում» (there is also). That boundary is Claude's reading, not asked. |
 
+## Decisions of 2026-12-04 (owner's review of the survivorship-bias Short)
+
+| ID | Decision | What it means in practice |
+|----|----------|---------------------------|
+| A85 | survivorship bias = «փրկվածի մոլորություն» | The name of the bias (statistics, critical thinking): «Սա կոչվում է փրկվածի մոլորություն», title «Փրկվածի մոլորություն». Not «վերապրողի սխալ», a model coinage the owner rejected. Not in the glossary before. |
+
 Rows about the source repo's pages rather than language (A56, A73, and three unnumbered rows on publishing solutions, showing solutions by default and the discrete sweep) were removed on 2026-11-24; they remain in the history of sample_problems_qysu.

@@ -111,5 +111,6 @@ These close every question in `QUESTIONS_FOR_NATIVE_SPEAKER.md` that the sources
 | ID | Decision | What it means in practice |
 |----|----------|---------------------------|
 | A85 | survivorship bias = «փրկվածի մոլորություն» | The name of the bias (statistics, critical thinking): «Սա կոչվում է փրկվածի մոլորություն», title «Փրկվածի մոլորություն». Not «վերապրողի սխալ», a model coinage the owner rejected. Not in the glossary before. |
+| A86 | Bulls and Cows (the digit code-breaking game) = «Կովիկներ ու ցուլիկներ» | The game's name, cows first, with the diminutives (owner, 2026-12-04, chosen over «Ցլեր և կովեր», «Ցլեր ու կովեր», «Կովեր ու ցլեր»). One bull = «ցուլիկ» (right digit, right place), one cow = «կովիկ» (right digit, wrong place); after a numeral the noun stays singular: «երկու ցուլիկ ու մեկ կովիկ». |
 
 Rows about the source repo's pages rather than language (A56, A73, and three unnumbered rows on publishing solutions, showing solutions by default and the discrete sweep) were removed on 2026-11-24; they remain in the history of sample_problems_qysu.
